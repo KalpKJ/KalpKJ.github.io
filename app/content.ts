@@ -21,7 +21,7 @@ export const site = {
     greeting: "Hey!",
     lead: "I'm Kalp, a computer science student at the University of Manitoba in Winnipeg.",
     body: [
-      "I build websites and apps. Some are for clients, like the Shopify store for KVSCHE and the Weebly site for Happy Brides. Others start with something I care about, like a search tool for the Bhagavad Gita.",
+      "I build websites and apps. Some are for clients, like the Shopify store for KVSCHE and the Weebly site for Happy Brides. Others start with something I care about, like an app that learns from my own chess games.",
       "Most of my work is front end, in React, Next.js and TypeScript. I've also built an Android app that keeps all its data on the phone in SQLite.",
       "Away from the screen I paint, draw my own manga characters and play chess.",
     ],
@@ -112,14 +112,6 @@ export const site = {
       tags: ["React", "TypeScript", "ONNX Runtime", "WebGL"],
       href: "https://kalpkj.github.io/jutsu/",
       code: "https://github.com/KalpKJ/jutsu",
-    },
-    {
-      name: "Ask the Gita",
-      description:
-        "Ask a question and read the Bhagavad Gita verses that answer it. All 701 verses are searched in the browser, and a local Llama model can write a short answer that cites them.",
-      tags: ["React", "TypeScript", "Transformers.js", "Ollama"],
-      href: "https://kalpkj.github.io/ask-the-gita/",
-      code: "https://github.com/KalpKJ/ask-the-gita",
     },
     {
       name: "Sundarkand",
