@@ -55,6 +55,18 @@ export const site = {
         code: "",
       },
       {
+        name: "Chess Insights",
+        description:
+          "A full-stack app that learns from my Chess.com games. It finds the positions I lose from, has Stockfish judge every move, and turns my mistakes into drills that come back on a schedule.",
+        tags: ["Java", "Spring Boot", "PostgreSQL", "Stockfish"],
+        kind: "Full-stack app",
+        year: "2026",
+        image: "/projects/chess-insights.webp",
+        alt: "A chess game replayed in Chess Insights, with a blunder marked on the board and each move judged",
+        href: "https://chess-insights-9kgr.onrender.com",
+        code: "https://github.com/KalpKJ/chess-insights",
+      },
+      {
         name: "KVSCHE",
         description: "A Shopify store for a client who makes custom-height wine displays, with full-width product photography.",
         tags: ["Shopify", "Liquid"],
